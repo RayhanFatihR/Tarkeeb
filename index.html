@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed": "#dce1ff",
+              "surface-container-lowest": "#ffffff",
+              "tertiary": "#735c00",
+              "tertiary-container": "#cca730",
+              "on-primary-fixed": "#00164e",
+              "secondary-fixed-dim": "#b4c5ff",
+              "secondary-fixed": "#dbe1ff",
+              "on-background": "#191c1e",
+              "primary-fixed-dim": "#b6c4ff",
+              "surface-bright": "#f7f9fb",
+              "surface-container-high": "#e6e8ea",
+              "on-error-container": "#93000a",
+              "surface-dim": "#d8dadc",
+              "surface": "#f7f9fb",
+              "on-secondary-container": "#fefcff",
+              "surface-variant": "#e0e3e5",
+              "error": "#ba1a1a",
+              "surface-container": "#eceef0",
+              "secondary": "#0051d5",
+              "inverse-primary": "#b6c4ff",
+              "error-container": "#ffdad6",
+              "on-secondary": "#ffffff",
+              "surface-tint": "#4059aa",
+              "surface-container-highest": "#e0e3e5",
+              "on-surface-variant": "#444651",
+              "on-primary-fixed-variant": "#264191",
+              "primary": "#00236f",
+              "outline": "#757682",
+              "on-secondary-fixed-variant": "#003ea8",
+              "on-tertiary": "#ffffff",
+              "surface-container-low": "#f2f4f6",
+              "on-error": "#ffffff",
+              "on-secondary-fixed": "#00174b",
+              "secondary-container": "#316bf3",
+              "on-primary": "#ffffff",
+              "primary-container": "#1e3a8a",
+              "on-surface": "#191c1e",
+              "background": "#f7f9fb",
+              "outline-variant": "#c5c5d3",
+              "tertiary-fixed": "#ffe088",
+              "on-tertiary-fixed-variant": "#574500",
+              "on-tertiary-container": "#4e3d00",
+              "on-tertiary-fixed": "#241a00",
+              "tertiary-fixed-dim": "#e9c349",
+              "on-primary-container": "#90a8ff",
+              "inverse-on-surface": "#eff1f3",
+              "inverse-surface": "#2d3133"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-nav { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+        .editorial-shadow { box-shadow: 0 30px 60px -12px rgba(0, 35, 111, 0.06); }
+        .hero-gradient { background: linear-gradient(135deg, #00236f 0%, #0051d5 100%); }
+        .gold-glow:hover { box-shadow: 0 0 20px rgba(204, 167, 48, 0.4); }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-tertiary-fixed selection:text-on-tertiary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 dark:bg-slate-900/70 backdrop-blur-xl shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-6 py-4">
+    
+<div class="text-2xl font-bold tracking-tighter text-blue-900 dark:text-white font-['Plus_Jakarta_Sans']">Takreeb</div>
+<div class="hidden md:flex items-center space-gap-8 gap-8">
+<a class="text-blue-900 dark:text-yellow-500 border-b-2 border-yellow-600 dark:border-yellow-500 pb-1 font-['Plus_Jakarta_Sans'] tracking-[-0.02em]" href="#">Fitur</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-blue-700 dark:hover:text-yellow-400 transition-colors duration-300 font-['Plus_Jakarta_Sans'] tracking-[-0.02em]" href="#">Metodologi</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-blue-700 dark:hover:text-yellow-400 transition-colors duration-300 font-['Plus_Jakarta_Sans'] tracking-[-0.02em]" href="#">Testimoni</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-blue-700 dark:hover:text-yellow-400 transition-colors duration-300 font-['Plus_Jakarta_Sans'] tracking-[-0.02em]" href="#">Download</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-slate-600 dark:text-slate-400 font-medium hover:text-blue-700 dark:hover:text-yellow-400 transition-colors duration-300 active:scale-95 px-4 py-2">Masuk</button>
+<button class="bg-primary text-white px-6 py-2.5 rounded-full font-semibold hero-gradient gold-glow transition-all active:scale-95">Mulai Belajar</button>
+</div>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative overflow-hidden px-6 lg:px-12 py-20 lg:py-32 max-w-7xl mx-auto">
+<div class="flex flex-col lg:flex-row items-center gap-16">
+<div class="lg:w-3/5 text-left z-10">
+<span class="inline-block px-4 py-1.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed text-xs font-bold tracking-widest uppercase mb-6">KURIKULUM AKADEMIK MODERN</span>
+<h1 class="text-5xl lg:text-7xl font-extrabold text-primary tracking-tight leading-[1.1] mb-8">
+                        Belajar Bahasa Arab Lebih Mudah dan Menyenangkan
+                    </h1>
+<p class="text-lg lg:text-xl text-on-surface-variant leading-relaxed mb-10 max-w-2xl">
+                        Takreeb menggabungkan metode klasik madrasah dengan algoritma cerdas untuk membantu Anda menguasai Nahwu dan Sharf melalui visualisasi data interaktif.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="hero-gradient text-white px-8 py-4 rounded-xl font-bold flex items-center justify-center gap-3 gold-glow transition-all active:scale-95 group">
+<span class="material-symbols-outlined text-2xl">download</span>
+                            Download di Google Play
+                        </button>
+<button class="bg-surface-container-high text-on-primary-fixed-variant px-8 py-4 rounded-xl font-bold hover:bg-surface-container-highest transition-all active:scale-95">
+                            Lihat Fitur
+                        </button>
+</div>
+</div>
+<div class="lg:w-2/5 relative">
+<div class="absolute -top-20 -right-20 w-96 h-96 bg-secondary/10 rounded-full blur-3xl"></div>
+<div class="relative editorial-shadow rounded-[3rem] p-4 bg-white/40 backdrop-blur-md transform rotate-3">
+<img alt="Takreeb Mobile Dashboard" class="rounded-[2.5rem] w-full shadow-2xl" data-alt="Smartphone display showing a clean Arabic learning dashboard interface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNpdbjAeJzpH9Pn5PT7bKU4D4UaH_6oluHw4wPbW7zutdHZeQ4YU3PglYQJXxRLosHLFq5ha2xQCp_FqHMPeL48HzCIr6NU4LAich7ZLoTq9ZCY_xe4d7DURlemUyUfuJlNCEjvXPy3Wr8hsk5NoQX0Tga5ApXLYRKUMaD4YS9XM9wxV8XykKHDtRPE2u-YPdmEuaRo5bPtl7ap0GbEqYMfsBoNCWbhvORdTc_LcXD01TkVQJjQJITpv4dFrKUL1rEdZQQGmwiem_T"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Fitur Unggulan (Bento Grid) -->
+<section class="bg-surface-container-low py-24 lg:py-32">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-20">
+<h2 class="text-3xl lg:text-5xl font-bold text-primary-fixed-variant mb-4">Fitur Unggulan</h2>
+<div class="w-12 h-1 bg-tertiary-container mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-[280px]">
+<!-- Grammar Tree -->
+ 
+<div class="md:col-span-8 bg-surface-container-lowest rounded-xl p-8 flex flex-col justify-between overflow-hidden group hover:bg-white transition-all duration-500 shadow-sm border border-outline-variant/10">
+<div>
+<span class="material-symbols-outlined text-4xl text-primary mb-6" style="font-variation-settings: 'FILL' 1;">account_tree</span>
+<h3 class="text-2xl font-bold text-on-surface mb-3">Grammar Tree</h3>
+<p class="text-on-surface-variant max-w-md">Visual struktur nahwu interaktif yang membedah kalimat kata demi kata dengan logika yang jernih.</p>
+</div>
+<div class="relative h-24 overflow-hidden -mb-8 -mr-8">
+<div class="flex gap-2 items-end justify-end">
+<div class="w-16 h-32 bg-primary-container/20 rounded-t-lg"></div>
+<div class="w-16 h-48 bg-primary/10 rounded-t-lg"></div>
+<div class="w-16 h-24 bg-tertiary-container/30 rounded-t-lg"></div>
+<div class="w-16 h-40 bg-primary/20 rounded-t-lg"></div>
+</div>
+</div>
+</div>
+<!-- Quiz Interaktif -->
+<div class="md:col-span-4 bg-primary text-white rounded-xl p-8 flex flex-col justify-between group hover:brightness-110 transition-all duration-500">
+<span class="material-symbols-outlined text-4xl mb-6 text-tertiary-fixed">quiz</span>
+<div>
+<h3 class="text-2xl font-bold mb-3">Quiz Interaktif</h3>
+<p class="text-primary-fixed/80">Gamifikasi yang menantang dan seru untuk menguji pemahaman Anda secara instan.</p>
+</div>
+</div>
+<!-- Community Diskusi -->
+<div class="md:col-span-4 bg-tertiary-fixed text-on-tertiary-fixed rounded-xl p-8 flex flex-col justify-between">
+<span class="material-symbols-outlined text-4xl mb-6">groups</span>
+<div>
+<h3 class="text-2xl font-bold mb-3 text-on-tertiary-fixed">Community Diskusi</h3>
+<p class="text-on-tertiary-fixed-variant">Belajar bersama ribuan santri dan mahasiswa dari seluruh penjuru dunia.</p>
+</div>
+</div>
+<!-- Progress & Gamifikasi -->
+<div class="md:col-span-8 bg-surface-container-lowest rounded-xl p-8 flex flex-col md:flex-row items-center gap-10 shadow-sm border border-outline-variant/10">
+<div class="flex-1">
+<span class="material-symbols-outlined text-4xl text-secondary mb-6" style="font-variation-settings: 'FILL' 1;">monitoring</span>
+<h3 class="text-2xl font-bold text-on-surface mb-3">Progress &amp; Gamifikasi</h3>
+<p class="text-on-surface-variant">Lacak XP harian Anda, pertahankan streak, dan raih sertifikat kompetensi akademik.</p>
+</div>
+<div class="flex-none p-6 bg-surface-container rounded-full aspect-square flex items-center justify-center relative">
+<div class="absolute inset-0 border-8 border-tertiary-container rounded-full border-t-transparent animate-spin-slow" style="animation: spin 8s linear infinite;"></div>
+<span class="text-3xl font-extrabold text-primary">85%</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Preview Aplikasi -->
+<section class="py-24 lg:py-32 bg-white overflow-hidden">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col lg:flex-row items-center gap-20">
+<div class="lg:w-1/2">
+<h2 class="text-4xl lg:text-5xl font-bold text-primary mb-8 tracking-tight">Eksplorasi Kurikulum Secara Visual</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed mb-12">
+                            Kami merancang antarmuka yang bersih dan fokus untuk meminimalisir distraksi, memungkinkan Anda menyelami kedalaman bahasa Arab dengan kenyamanan maksimal.
+                        </p>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-lg bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-on-primary-fixed-variant">check_circle</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Navigasi Berbasis Konteks</h4>
+<p class="text-sm text-on-surface-variant">Pindah antar bab dengan sistem hierarki yang logis.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-lg bg-tertiary-fixed flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-on-tertiary-fixed-variant">dark_mode</span>
+</div>
+<div>
+    
+<h4 class="font-bold text-on-surface">Mode Belajar Malam</h4>
+<p class="text-sm text-on-surface-variant">Otimasi kontras tinggi untuk belajar di malam hari.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:w-1/2 grid grid-cols-2 gap-6 relative">
+<div class="absolute -z-10 bg-secondary/5 inset-0 blur-3xl rounded-full scale-150"></div>
+<img alt="Takreeb Grammar Tree" class="rounded-xl shadow-lg transform translate-y-12" data-alt="App screenshot showing interactive grammar hierarchy tree" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxNYEGAJiqbWauGgBHEVY-uGYjE7PHvYYCb2YUgjwLge3nzi8Whv9mJQC0csUsXp0LlMMlt_P4jorENA-koFxwSFagTNU98xaXYC7jAswu9wRPOoalHlFbT4i5QTApuIiL6n3J0wMranhgHHdycZF2p9pPOusQ-3VmTglAt8Wh_uzNrjnl9CbrF6I3vXEudv5vGfQSvniCRFrkKn1gd5cnIHqk1N-iREk6N6ThbAqe8Z7-mq49nZqnAbVvWbHx5UACn_qU4MlbAjVD"/>
+<img alt="Takreeb Community Screen" class="rounded-xl shadow-lg transform -translate-y-12" data-alt="App screenshot showing community forum and discussion thread" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJLGEH9bvnr3-c-cJNISSqrbEfOBbGTfv19NBXhwG9U7sRxls1gCHRe8hx5CSyJ16cfXthvdYAE6bta0bnkekvI1Z9aenI2MzT3ThjfvdHBnP4KDEJSSS2zht4UHMzj54JipeZeYja-KMxoyrzFQ6Wvs9KBPIHG5YhFMlHb0WyCYFzMp9vcUrREW7uVWuo9M61gTFHq8PbYAMT4uH75OaUvF2ueoqzgKlfHuVHB2_WaZ6nlmAk0OFoO91eMsClAUHNCeYeHqpKRwYL"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimoni Pengguna -->
+<section class="py-24 lg:py-32 bg-surface">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-3xl font-bold text-primary mb-4">Apa Kata Mereka?</h2>
+<p class="text-on-surface-variant">Ribuan pembelajar telah bergabung dan bertransformasi bersama Takreeb.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Testimonial 1 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl editorial-shadow border border-outline-variant/10">
+<div class="flex text-tertiary-container mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface italic mb-8">"Takreeb membuat pelajaran Nahwu yang dulu terasa menakutkan jadi sangat logis dan mudah dipahami berkat Grammar Tree-nya."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center font-bold text-on-primary-fixed-variant">AF</div>
+<div>
+<h5 class="font-bold text-primary">Ahmad F.</h5>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest">Santri</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl editorial-shadow border border-outline-variant/10">
+<div class="flex text-tertiary-container mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface italic mb-8">"Komunitas diskusinya sangat membantu saat saya kesulitan memahami perubahan harakat di kalimat yang kompleks."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center font-bold text-on-tertiary-fixed-variant">SA</div>
+<div>
+<h5 class="font-bold text-primary">Siti A.</h5>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest">Mahasiswa</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+ 
+<div class="max-w-7xl mx-auto px-8 py-8 border-t border-slate-200 dark:border-slate-800 text-center">
+<p class="text-slate-500 dark:text-slate-400 font-['Plus_Jakarta_Sans'] text-sm leading-relaxed">
+                © 2024 Takreeb. Kurikulum Akademik Bahasa Arab Digital Terpercaya.
+            </p>
+</div>
+</footer>
+</body></html>
